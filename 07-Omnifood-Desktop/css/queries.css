@@ -1,0 +1,75 @@
+@media (max-width: 75em) {
+  html {
+    font-size: 56.25%;
+  }
+  .header {
+    padding: 0 3.2rem;
+  }
+}
+
+@media (max-width: 60em) {
+  html {
+    font-size: 50%;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    justify-content: center;
+  }
+  .hero-text-box {
+    text-align: center;
+  }
+  .delivered-meals {
+    justify-content: center;
+  }
+  .hero-img-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .hero-img {
+    width: 75%;
+  }
+  .hero-text-box {
+    width: 95%;
+  }
+
+  .main-nav-list {
+    gap: 2.4rem;
+  }
+  .grid {
+    justify-content: center;
+    justify-items: center;
+    row-gap: 9.6rem;
+    column-gap: 0;
+  }
+  .grid--2-cols {
+    grid-template-columns: 1fr;
+  }
+  .grid--3-cols {
+    grid-template-columns: 1fr;
+  }
+  .step-number:nth-child(2) {
+    grid-row: 3;
+  }
+  .step-img-box:nth-child(2) {
+    grid-row: 4;
+  }
+  .meal {
+    width: 70%;
+  }
+  .meal-content {
+    padding: 1.6rem 2.4rem 2.4rem 1.2em;
+  }
+  .princing-plan--starter {
+    justify-self: center;
+  }
+}
+@media (max-width: 20em) {
+  html {
+    font-size: 40%;
+  }
+  .btn:link,
+  .btn:visited {
+    display: block;
+  }
+}
